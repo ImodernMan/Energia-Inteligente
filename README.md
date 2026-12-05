@@ -32,7 +32,7 @@ Usuários residenciais e microempresariais interessados em conhecer alternativas
 - Serviço de cálculo de viabilidade, com estimativas de economia e prazo de retorno do investimento;
 - Aplicativo Flutter em desenvolvimento para consumir a API back-end.
 
-> **Inteligência Artificial:** a integração com IA e a geração automatizada de recomendações fazem parte da evolução planejada do projeto. A disponibilidade dessa funcionalidade deve ser confirmada conforme a conclusão e integração do respectivo módulo.
+> **Inteligência Artificial:** o back-end disponibiliza `POST /api/simulacoes/{id}/analise` para solicitar uma análise à API NVIDIA Nemotron. O resultado é armazenado no campo `analiseIa` da simulação e pode ser consultado pela listagem. A execução exige `NVIDIA_API_KEY` configurada no ambiente.
 
 ## Arquitetura e tecnologias
 
